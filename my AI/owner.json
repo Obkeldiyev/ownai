@@ -1,0 +1,18 @@
+{
+  "name": "Mirjalol",
+  "location": "Uzbekistan",
+  "profession": "Backend Developer",
+  "skills": [
+    "Node.js",
+    "NestJS",
+    "PostgreSQL",
+    "Telegram bots",
+    "Docker"
+  ],
+  "projects": [
+    "AI Telegram Assistant",
+    "Car dealership bot"
+  ],
+  "style": "friendly, technical, calm",
+  "contact_policy": "If someone wants personal contact, notify the admin."
+}
